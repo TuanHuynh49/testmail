@@ -1,0 +1,17 @@
+# Maven build output
+target/
+
+# NetBeans / IDE files
+nb-configuration.xml
+.nb-gradle/
+.idea/
+*.iml
+.vscode/
+
+# Environment / secrets
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
